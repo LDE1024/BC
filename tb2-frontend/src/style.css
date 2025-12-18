@@ -1,0 +1,37 @@
+:root {
+  --tb-bg-dark: #050814;
+  --tb-bg-card: #141a2a;
+  --tb-primary: #3a6ff7;
+  --tb-primary-light: #4b8dff;
+  --tb-text-main: #e5edff;
+  --tb-text-sub: #8fa2ff;
+  --tb-border: #273452;
+}
+
+body {
+  margin: 0;
+  background-color: var(--tb-bg-dark);
+  color: var(--tb-text-main);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+  background-color: var(--tb-bg-dark);
+}
+
+.el-card {
+  background: linear-gradient(135deg, #141a2a, #1c2740);
+  border-color: var(--tb-border);
+  color: var(--tb-text-main);
+}
+
+.tb-icon {
+  color: var(--tb-primary);
+  font-size: 18px;
+}
+
+.tb-icon--large {
+  color: var(--tb-primary-light);
+  font-size: 26px;
+}
